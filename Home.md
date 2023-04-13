@@ -14,6 +14,7 @@ Welcome to the 8-bit-soundchips wiki!
 
 + https://forums.atariage.com/topic/257096-arduino-to-tia-help/
 + http://www.midibox.org/dokuwiki/doku.php?id=midibox_tia
++ https://github.com/alicedb2/loveTIA
 
 # CO12294 POKEY
 + http://little-scale.blogspot.com/search/label/pokey
