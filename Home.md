@@ -50,6 +50,9 @@ Welcome to the 8-bit-soundchips wiki!
 + https://www.instructables.com/Arduino-Vintage-Speech-Chip/
 + https://www.pcbway.com/project/shareproject/SP0256_AL2_Speech_synthesiser_with_serial_I_O_for_Arduino_PIC_etc_f5d5ec73.html
 
+# TMS5220
+
+
 # YM2151
 + https://github.com/h1romas4/arduino-vgmplayer
 + https://github.com/miotislucifugis/Yamaha-YM2151-Arduino-DIY-Synth-
