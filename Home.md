@@ -21,6 +21,9 @@ Welcome to the 8-bit-soundchips wiki!
 + http://www.midibox.org/dokuwiki/doku.php?id=midibox_pokey
 + http://www.midibox.org/dokuwiki/doku.php?id=midibox_pokey_2
 
+# MEA8000
++ https://www.cpcwiki.eu/index.php/MEA8000_Figures
+
 # MEB2636
 
 # MOS6560 VIC
