@@ -32,6 +32,7 @@ Welcome to the 8-bit-soundchips wiki!
 + http://www.ucapps.de/midibox_sid.html
 + http://www.ucapps.de/midibox_sid_v1.html
 + https://kaput.retroarchive.org/Arduino_SID/
++ https://www.waitingforfriday.com/?p=661
 
 # MOS7360/8360 TED
 
