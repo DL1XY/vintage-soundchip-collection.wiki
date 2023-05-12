@@ -48,6 +48,7 @@ Welcome to the 8-bit-soundchips wiki!
 + http://danceswithferrets.org/geekblog/?p=93
 + https://arduinoplusplus.wordpress.com/2019/10/05/making-noise-with-a-sn76489-digital-sound-generator-part-1/
 + https://github.com/tyrkelko/sn76489
++ https://www.smspower.org/Development/SN76489
 
 # SP0256
 + https://www.bot-thoughts.com/2010/02/sp0256-al2-speech-with-arduino.html
